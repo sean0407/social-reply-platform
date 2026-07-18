@@ -1,0 +1,42 @@
+# Build
+.next/
+out/
+dist/
+build/
+
+# Deps
+node_modules/
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Vercel
+.vercel
+
+# Supabase
+supabase/.branches
+supabase/.temp
+
+# Test
+coverage/
+
+# Local data
+data/local/
+*.local.json
+
+# AGENTS.md is local-only (workspace SOP)
+AGENTS.md
